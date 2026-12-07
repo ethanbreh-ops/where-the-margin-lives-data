@@ -1,0 +1,9 @@
+{
+  "source": "https://swe-rebench.com/",
+  "snapshot_date": "2026-12-07",
+  "fetched_at_utc": "2026-12-07T20:58:40+00:00",
+  "source_sha256": "fbb1b659562843da266aa20ec2295253d727ccd9b9469c78ab32df6fad1fffed",
+  "models": 117,
+  "rows": 40326,
+  "csv_sha256": "64b0b5e6d452bee6cc221f0cd8c3c13880cbb06aa87e6225d44d6998cdfdac3f"
+}
