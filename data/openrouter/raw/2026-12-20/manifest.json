@@ -1,0 +1,16 @@
+{
+  "endpoint_rows": 2513,
+  "failures": {},
+  "fetched_at_utc": "2026-12-20T12:10:21+00:00",
+  "finished_at_utc": "2026-12-20T12:10:26+00:00",
+  "models_listed": 479,
+  "models_with_endpoints": 479,
+  "script_version": "1",
+  "sha256": {
+    "endpoints.json.gz": "9e2e2836daa28ebdfdc768d155ded92f44fe74647b1d1bf49612dbcded95148e",
+    "models.json.gz": "1fe727fa77bae6f3f7f1aa7402e181e633a30e98df5232e4df7a7d68b7e564e7",
+    "normalized/2026-12-20.csv": "bbed3048de6f0589cd4d5bbda1dc3c756fb9d3bb51d9f22f9a629afa37e9dee9"
+  },
+  "snapshot_date": "2026-12-20",
+  "source": "openrouter"
+}
