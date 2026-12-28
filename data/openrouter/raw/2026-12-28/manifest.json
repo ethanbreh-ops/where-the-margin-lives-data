@@ -1,0 +1,22 @@
+{
+  "endpoint_rows": 2631,
+  "failures": {
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": "https://openrouter.ai/api/v1/models/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428/endpoints: HTTP Error 404: Not Found",
+    "openai/gpt-5.6-cyber": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-cyber-20260807/endpoints: HTTP Error 404: Not Found",
+    "recursive/flint-v1.1:free": "https://openrouter.ai/api/v1/models/recursive/flint-v1.1-20261202/endpoints: HTTP Error 404: Not Found",
+    "scaledown/toolcall:free": "https://openrouter.ai/api/v1/models/scaledown/toolcall-20261201/endpoints: HTTP Error 404: Not Found",
+    "thinkingmachines/inkling-small:batch": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-small-20260730/endpoints: HTTP Error 404: Not Found"
+  },
+  "fetched_at_utc": "2026-12-28T16:33:12+00:00",
+  "finished_at_utc": "2026-12-28T16:33:22+00:00",
+  "models_listed": 491,
+  "models_with_endpoints": 486,
+  "script_version": "1",
+  "sha256": {
+    "endpoints.json.gz": "0d44d54690afb26d5f0627d582c99a19ccd6471cd418d57e864f934ef7786a9b",
+    "models.json.gz": "6c0cdfb0d5a4c642824cee70155de3da755fcffe70b8f34988594ded8834bfcb",
+    "normalized/2026-12-28.csv": "51e96c339fbbf8dbfe8b45b891249749fc4284c3308a95ca4cec6cc78d6163d6"
+  },
+  "snapshot_date": "2026-12-28",
+  "source": "openrouter"
+}
