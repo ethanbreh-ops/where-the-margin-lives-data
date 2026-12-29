@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).parent))
+import amend_repricing as ar  # noqa: E402
 import fetch_holdout as fh  # noqa: E402
 import review_rule as rr  # noqa: E402
 
@@ -282,6 +283,19 @@ class TestHoldoutParser(unittest.TestCase):
         self.assertIsNone(row["output"])
         self.assertIsNone(row["repriced"])
         self.assertIn("token usage missing", problems)
+
+
+class TestRepricingAmendment(unittest.TestCase):
+    def test_cached_tokens(self):
+        call = lambda u: {"role": "assistant", "extra": {"response": {"usage": u}}}  # noqa: E731
+        traj = {"messages": [{"role": "user"}, call({"cached_tokens": 7}), call({})]}
+        self.assertEqual(ar.cached_tokens(traj), (7, 1))
+
+    def test_only_kimi_changes(self):
+        runs = [run(1, 5, True, sub=ar.KIMI, total=1100, output=100), run(1, 5, True, sub=GPT)]
+        kimi, other = ar.reprice(runs, {"t1": 600})
+        self.assertAlmostEqual(kimi["repriced"], (400 * 0.6 + 600 * 0.15 + 100 * 2.5) / 1e6)
+        self.assertEqual(other, runs[1])
 
 
 class TestFetchToLoad(unittest.TestCase):
