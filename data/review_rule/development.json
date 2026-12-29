@@ -1,0 +1,469 @@
+{
+ "dev_tasks_sha256": "7b1413718ecbd403e2526b5969aed8faf51199a9b4a138f8423d5c894a41716c",
+ "exit_counts": {
+  "Submitted": 2974,
+  "LimitsExceeded": 18,
+  "ServiceUnavailableError": 7,
+  "Timeout": 1
+ },
+ "exit_counts_by_model": {
+  "20260217_mini-v2.0.0_claude-4-5-haiku-high": {
+   "Submitted": 250
+  },
+  "20260217_mini-v2.0.0_claude-4-5-opus-high": {
+   "Submitted": 247,
+   "LimitsExceeded": 3
+  },
+  "20260217_mini-v2.0.0_claude-4-5-sonnet-high": {
+   "Submitted": 250
+  },
+  "20260217_mini-v2.0.0_claude-4-6-opus": {
+   "Submitted": 246,
+   "LimitsExceeded": 4
+  },
+  "20260217_mini-v2.0.0_deepseek-3-2-high": {
+   "Submitted": 249,
+   "LimitsExceeded": 1
+  },
+  "20260217_mini-v2.0.0_gemini-3-flash-high": {
+   "Submitted": 246,
+   "ServiceUnavailableError": 3,
+   "Timeout": 1
+  },
+  "20260217_mini-v2.0.0_glm-5-high": {
+   "LimitsExceeded": 4,
+   "Submitted": 246
+  },
+  "20260217_mini-v2.0.0_gpt-5-2-high": {
+   "Submitted": 250
+  },
+  "20260217_mini-v2.0.0_gpt-5-mini": {
+   "Submitted": 250
+  },
+  "20260217_mini-v2.0.0_kimi-k2-5-high": {
+   "Submitted": 250
+  },
+  "20260217_mini-v2.0.0_minimax-2-5-high": {
+   "Submitted": 250
+  },
+  "20260226_mini-v2.0.0_gemini-3-pro-high": {
+   "Submitted": 240,
+   "LimitsExceeded": 6,
+   "ServiceUnavailableError": 4
+  }
+ },
+ "models": {
+  "20260217_mini-v2.0.0_claude-4-5-haiku-high": {
+   "N": 250,
+   "k": 50,
+   "F": 82,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 27,
+    "calls": 22,
+    "output": 24,
+    "total": 26,
+    "first_input": 20
+   },
+   "lift": {
+    "cost": 21.200000000000003,
+    "calls": 11.2,
+    "output": 15.199999999999998,
+    "total": 19.2,
+    "first_input": 7.200000000000001
+   },
+   "reviewed_sha256": "891a125f68b596c0aaf425183345ccf65d0995c466b3e953d823197e0d804036"
+  },
+  "20260217_mini-v2.0.0_claude-4-5-opus-high": {
+   "N": 247,
+   "k": 49,
+   "F": 54,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 23,
+    "calls": 19,
+    "output": 23,
+    "total": 21,
+    "first_input": 14
+   },
+   "lift": {
+    "cost": 25.07642733206643,
+    "calls": 16.91316202594398,
+    "output": 25.07642733206643,
+    "total": 20.994794679005203,
+    "first_input": 6.709080393290917
+   },
+   "reviewed_sha256": "117e75c8ecee47de69da552c8253ebd4f7810230129281ba255ba648d4d583bd"
+  },
+  "20260217_mini-v2.0.0_claude-4-5-sonnet-high": {
+   "N": 250,
+   "k": 50,
+   "F": 68,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 22,
+    "calls": 20,
+    "output": 21,
+    "total": 22,
+    "first_input": 19
+   },
+   "lift": {
+    "cost": 16.799999999999997,
+    "calls": 12.8,
+    "output": 14.799999999999997,
+    "total": 16.799999999999997,
+    "first_input": 10.799999999999999
+   },
+   "reviewed_sha256": "82e695233900fa77d19f20c2496808aed98855ba7298162166bb718ad4c7f85d"
+  },
+  "20260217_mini-v2.0.0_claude-4-6-opus": {
+   "N": 246,
+   "k": 49,
+   "F": 55,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 13,
+    "calls": 18,
+    "output": 13,
+    "total": 16,
+    "first_input": 10
+   },
+   "lift": {
+    "cost": 4.172888667662189,
+    "calls": 14.37697030031525,
+    "output": 4.172888667662189,
+    "total": 10.295337647254021,
+    "first_input": -1.949560311929649
+   },
+   "reviewed_sha256": "52d98ba50d773d023afebcc87ea8d0f93869eada2543b1bffc9d532be037ccb1"
+  },
+  "20260217_mini-v2.0.0_deepseek-3-2-high": {
+   "N": 249,
+   "k": 49,
+   "F": 73,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 22,
+    "calls": 21,
+    "output": 26,
+    "total": 24,
+    "first_input": 18
+   },
+   "lift": {
+    "cost": 15.58069010736825,
+    "calls": 13.539873780837636,
+    "output": 23.743955413490703,
+    "total": 19.662322760429475,
+    "first_input": 7.4174248012458035
+   },
+   "reviewed_sha256": "d0fc7c494c6cebc0735712ea5ce35c5cc6e0328e4ea2131d4d6c92e6bbfddb64"
+  },
+  "20260217_mini-v2.0.0_gemini-3-flash-high": {
+   "N": 246,
+   "k": 49,
+   "F": 55,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 16,
+    "calls": 14,
+    "output": 20,
+    "total": 18,
+    "first_input": 15
+   },
+   "lift": {
+    "cost": 10.295337647254021,
+    "calls": 6.213704994192798,
+    "output": 18.458602953376474,
+    "total": 14.37697030031525,
+    "first_input": 8.254521320723413
+   },
+   "reviewed_sha256": "73faae8b4f2b3ee8d611165c8e3ae3b75eab2f5a3afda3f4b60174f30f06a3ec"
+  },
+  "20260217_mini-v2.0.0_glm-5-high": {
+   "N": 246,
+   "k": 49,
+   "F": 62,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 23,
+    "calls": 24,
+    "output": 20,
+    "total": 24,
+    "first_input": 16
+   },
+   "lift": {
+    "cost": 21.73552347768376,
+    "calls": 23.77633980421437,
+    "output": 15.613074498091922,
+    "total": 23.77633980421437,
+    "first_input": 7.44980919196947
+   },
+   "reviewed_sha256": "5455963e7fe24f3c6e8292c537fb3a1913a160d47b35fd7f7b4aabb2b5d769cf"
+  },
+  "20260217_mini-v2.0.0_gpt-5-2-high": {
+   "N": 250,
+   "k": 50,
+   "F": 70,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 23,
+    "calls": 20,
+    "output": 25,
+    "total": 20,
+    "first_input": 15
+   },
+   "lift": {
+    "cost": 18.0,
+    "calls": 12.0,
+    "output": 21.999999999999996,
+    "total": 12.0,
+    "first_input": 1.9999999999999962
+   },
+   "reviewed_sha256": "2a24086970fd65b91fbb7ba0bdc5e7e01a0bed55b04eef98dfa69ecacf098923"
+  },
+  "20260217_mini-v2.0.0_gpt-5-mini": {
+   "N": 250,
+   "k": 50,
+   "F": 102,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 30,
+    "calls": 29,
+    "output": 32,
+    "total": 29,
+    "first_input": 20
+   },
+   "lift": {
+    "cost": 19.2,
+    "calls": 17.2,
+    "output": 23.200000000000003,
+    "total": 17.2,
+    "first_input": -0.7999999999999952
+   },
+   "reviewed_sha256": "e90c2c60d43880e64405eb5b84f87463cf940ecc84f8519c0646c16123739f12"
+  },
+  "20260217_mini-v2.0.0_kimi-k2-5-high": {
+   "N": 250,
+   "k": 50,
+   "F": 71,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 21,
+    "calls": 18,
+    "output": 19,
+    "total": 21,
+    "first_input": 17
+   },
+   "lift": {
+    "cost": 13.600000000000001,
+    "calls": 7.600000000000001,
+    "output": 9.600000000000003,
+    "total": 13.600000000000001,
+    "first_input": 5.600000000000005
+   },
+   "reviewed_sha256": "271c6bd33de57c79149121a242ee8f1ae72c21d179235f5393ce4c786e7e09ff"
+  },
+  "20260217_mini-v2.0.0_minimax-2-5-high": {
+   "N": 250,
+   "k": 50,
+   "F": 60,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 20,
+    "calls": 22,
+    "output": 20,
+    "total": 21,
+    "first_input": 15
+   },
+   "lift": {
+    "cost": 16.000000000000004,
+    "calls": 20.0,
+    "output": 16.000000000000004,
+    "total": 18.0,
+    "first_input": 6.0
+   },
+   "reviewed_sha256": "b08ea267289388cbf358874335b6af1cc7c1fc7f816aa475f7cfc4cf5ce60eef"
+  },
+  "20260226_mini-v2.0.0_gemini-3-pro-high": {
+   "N": 240,
+   "k": 48,
+   "F": 60,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 15,
+    "calls": 14,
+    "output": 20,
+    "total": 15,
+    "first_input": 14
+   },
+   "lift": {
+    "cost": 6.25,
+    "calls": 4.166666666666669,
+    "output": 16.666666666666668,
+    "total": 6.25,
+    "first_input": 4.166666666666669
+   },
+   "reviewed_sha256": "75227adac9e5bf3cbccc6232e26ff6b9185a6f5ad696433320098a765753f81b"
+  }
+ },
+ "pooled": {
+  "cost": 15.659238936002888,
+  "calls": 13.315559797680892,
+  "output": 17.04430129427953,
+  "total": 16.012980432601527,
+  "first_input": 5.237328505163886
+ },
+ "pooled_ci": {
+  "cost": [
+   11.17128923324523,
+   20.598202695315177
+  ],
+  "calls": [
+   8.836384597170936,
+   17.963784288018005
+  ],
+  "output": [
+   11.928556371337104,
+   21.849305601180482
+  ],
+  "total": [
+   10.879381915194326,
+   20.546865943646857
+  ],
+  "first_input": [
+   -2.543085927478356,
+   12.699853607723455
+  ]
+ },
+ "diff": {
+  "calls": 2.3436791383219955,
+  "output": -1.3850623582766441,
+  "total": -0.3537414965986394,
+  "first_input": 10.421910430839002
+ },
+ "diff_ci": {
+  "calls": [
+   -0.18765680030877588,
+   5.035295146427364
+  ],
+  "output": [
+   -4.013649466878951,
+   1.8402768731606096
+  ],
+  "total": [
+   -1.7080569727891157,
+   2.010629704009263
+  ],
+  "first_input": [
+   2.4697019587977036,
+   19.153061224489797
+  ]
+ },
+ "missing_verdict_cases": {
+  "worst": [
+   11.17128923324523,
+   20.598202695315177
+  ],
+  "best": [
+   11.17128923324523,
+   20.598202695315177
+  ]
+ },
+ "verdict": "useful",
+ "infeasible_rankings": [],
+ "bands": {
+  "hard": {
+   "runs": 790,
+   "reviewed": 153,
+   "reviewed_wrong": 115,
+   "expected_wrong": 126.20794561792624,
+   "lift": -7.325454652239375
+  },
+  "middle": {
+   "runs": 428,
+   "reviewed": 81,
+   "reviewed_wrong": 19,
+   "expected_wrong": 19.519362520165224,
+   "lift": -0.6411882965002764
+  },
+  "easy": {
+   "runs": 1756,
+   "reviewed": 346,
+   "reviewed_wrong": 29,
+   "expected_wrong": 11.406148800813302,
+   "lift": 5.0849280922504905
+  }
+ },
+ "fixed_effects": {
+  "model_effects": {
+   "gap": 19.60202025591542,
+   "se": 3.598220396889027
+  },
+  "model_and_task_effects": {
+   "gap": -2.936124164466061,
+   "se": 2.3112239531156327
+  }
+ },
+ "midrun": {
+  "10": {
+   "pooled": 0.8804801128684381,
+   "eligible": 2946,
+   "models": {
+    "20260217_mini-v2.0.0_claude-4-5-haiku-high": 3.1999999999999975,
+    "20260217_mini-v2.0.0_claude-4-5-opus-high": 5.587557603686635,
+    "20260217_mini-v2.0.0_claude-4-5-sonnet-high": -1.200000000000001,
+    "20260217_mini-v2.0.0_claude-4-6-opus": 4.545454545454547,
+    "20260217_mini-v2.0.0_deepseek-3-2-high": -1.5999999999999959,
+    "20260217_mini-v2.0.0_gemini-3-flash-high": 4.172888667662189,
+    "20260217_mini-v2.0.0_glm-5-high": 2.0654044750430254,
+    "20260217_mini-v2.0.0_gpt-5-2-high": -1.581837554298826,
+    "20260217_mini-v2.0.0_gpt-5-mini": -8.15153963551486,
+    "20260217_mini-v2.0.0_kimi-k2-5-high": 1.8673056267041244,
+    "20260217_mini-v2.0.0_minimax-2-5-high": 4.0000000000000036,
+    "20260226_mini-v2.0.0_gemini-3-pro-high": -2.339472374315582
+   },
+   "active_runs_without_spend": {}
+  },
+  "20": {
+   "pooled": 3.9094128002122726,
+   "eligible": 2607,
+   "models": {
+    "20260217_mini-v2.0.0_claude-4-5-haiku-high": -2.5861356688424375,
+    "20260217_mini-v2.0.0_claude-4-5-opus-high": 7.704033771106944,
+    "20260217_mini-v2.0.0_claude-4-5-sonnet-high": 5.122696852020159,
+    "20260217_mini-v2.0.0_claude-4-6-opus": -5.238095238095236,
+    "20260217_mini-v2.0.0_deepseek-3-2-high": 8.400000000000002,
+    "20260217_mini-v2.0.0_gemini-3-flash-high": 4.172888667662189,
+    "20260217_mini-v2.0.0_glm-5-high": 7.755102040816325,
+    "20260217_mini-v2.0.0_gpt-5-2-high": 2.896341463414637,
+    "20260217_mini-v2.0.0_gpt-5-mini": 6.2724014336917655,
+    "20260217_mini-v2.0.0_kimi-k2-5-high": 3.24483775811209,
+    "20260217_mini-v2.0.0_minimax-2-5-high": -1.281937149470311,
+    "20260226_mini-v2.0.0_gemini-3-pro-high": 10.450819672131145
+   },
+   "active_runs_without_spend": {}
+  }
+ },
+ "break_even": {
+  "k": 593,
+  "C_cost_rule": 255,
+  "C_random_expected": 161.938175056303,
+  "W_over_R": {
+   "s=1.0": {
+    "cost_rule": 2.3254901960784315,
+    "random": 3.6618913347258886
+   },
+   "s=0.5": {
+    "cost_rule": 4.650980392156863,
+    "random": 7.323782669451777
+   },
+   "s=0.25": {
+    "cost_rule": 9.301960784313726,
+    "random": 14.647565338903554
+   }
+  }
+ },
+ "replicates": 10000,
+ "seed": 20261228,
+ "strongest_baseline": "output"
+}

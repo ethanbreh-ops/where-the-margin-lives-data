@@ -1,0 +1,96 @@
+{
+ "written": "2026-12-28, before any holdout file was downloaded",
+ "plan_sha256": "45fed7374d14c5405302e5d7d0e947abe97832fa26ca1c86391c4d9d9d336227",
+ "contract_sha256": "3bd8fc1f8c58ffc1d3d97b92cd83b0d29c40db40663e43dc6a1fd083d85e05bf",
+ "code_sha256": {
+  "review_rule.py": "07a7e035dc50c7b1d4e291485d32a29eedc8e679d60788d1673cc5f3139f09d7",
+  "fetch_holdout.py": "5e77eef10a7345f5f421324be04c14d91ccca8fddac7d37b34dd52de13e5fd74",
+  "extract_trajectories.py": "16b03e4fee3c20d71621bf8643c8ab4bc2a5f2d89e3a915599513357d27c4a9d"
+ },
+ "input_sha256": {
+  "data/swebench/instances.csv": "118f35dcb9b9543e1c5c782161e1ea79da519344344e26905bbcd6d8070ac041",
+  "data/swebench/calls.csv.gz": "f22e5d8fcdfb386252d61f43c46efcf755ad72ef6ed471e4787f64eda98d25ab",
+  "data/review_rule/development.json": "5c2e8694304ff7bfac4e1d6ba9aae3937ac7ca2f8fbcfd4536b653a5a23bed0e",
+  "data/review_rule/power.json": "24ed8a548ebf20d4afa0f4b10e0743fed3b4221bb807b3d658755863d493bd4a"
+ },
+ "hash_note": "Text files are hashed with LF line endings.",
+ "holdout_submissions": [
+  "20251201_mini-v1.17.1_glm-4.6",
+  "20251210_mini-v1.17.2_kimi-k2-thinking",
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11"
+ ],
+ "holdout_tasks_sha256": "0456bd5df803e0f06a3696c0f8e6a73223265b1fb02e6c8b4898cb03bf57346a",
+ "rule": {
+  "population": "exit_status == Submitted",
+  "wrong": "harness report.json resolved is false",
+  "rank": "logged total run cost, highest first; ties to the lower SHA-256 of instance_id",
+  "k": "N//5 per model",
+  "pooled": "plain mean of the three models' lifts",
+  "interval": "5th to 95th percentile of 10,000 whole-task resamples, one draw shared by all models, re-ranked each time, seed 20261228"
+ },
+ "D_points": 10.0,
+ "verdict_table": {
+  "useful": "lower bound > 10",
+  "not_useful": "upper bound < 10",
+  "inconclusive": "otherwise; numerical ties (within 1e-10) count as inconclusive"
+ },
+ "predicted_lift_points": {
+  "20251201_mini-v1.17.1_glm-4.6": 15.7,
+  "20251210_mini-v1.17.2_kimi-k2-thinking": 15.7,
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": 15.7,
+  "pooled": 15.7
+ },
+ "prediction_basis": "The mean development lift, 15.7 points, for each model and pooled. Development models ranged from 4.2 to 25.1.",
+ "tolerance_points": {
+  "pooled": 7.0,
+  "per_model": 12.0
+ },
+ "tolerance_rule": "The forecast is right if the observed point lift is within the tolerance (with missing verdicts, at both bounds). These are forecast tolerances, not confidence intervals. They never affect the verdict.",
+ "predicted_sign": "positive in all three models",
+ "predicted_verdict": "inconclusive",
+ "verdict_probabilities": {
+  "useful": 0.45,
+  "inconclusive": 0.545,
+  "not_useful": 0.005,
+  "basis": "power.json with development lifts as observed: useful 41% or 50%, by mechanism"
+ },
+ "strongest_baseline": "output",
+ "development_lift_points": {
+  "cost": 15.659238936002888,
+  "calls": 13.315559797680892,
+  "output": 17.04430129427953,
+  "total": 16.012980432601527,
+  "first_input": 5.237328505163886
+ },
+ "predicted_cost_minus_baseline": -1.4,
+ "incremental_rule": "Cost earns credit only if the 90% interval of cost minus output-token lift is wholly above zero; otherwise 'incremental superiority unestablished', which is also the prediction. A failure here does not show the two are equal: about 8 points of true difference would be needed for an 80% chance of success.",
+ "infeasible_rules": {
+  "primary": "any run without a usable exit status, any submitted run without a positive finite logged total cost, or any resample that leaves a model with nothing to review. No substitutes, no two-model fallback.",
+  "baseline": "if output tokens are missing for any submitted run, the comparison is infeasible; no other baseline is promoted."
+ },
+ "missing_verdict_rule": "Kept in the ranking. Worst and best case computed in every resample; both intervals must give the same verdict, otherwise inconclusive.",
+ "power": {
+  "true_lift_for_80pct_useful": 20.0,
+  "p_useful_at_true_lift_10": 0.04,
+  "true_lift_for_80pct_not_useful": "about 0.5 to 0.7",
+  "assumption": "holdout models behave like trios of development models"
+ },
+ "cannot_change_the_verdict": [
+  "difficulty bands (0.5 and 0.9 cut points, rated by the 12 development models)",
+  "task and model fixed effects",
+  "mid-run ranking after calls 10 and 20",
+  "break-even W/R = k/(sC) at s = 1, 0.5, 0.25",
+  "repriced sensitivity: the same test ranked by tokens x list price (prices in fetch_holdout.py). If its would-be verdict differs, the page says so beside the headline.",
+  "calls logged at $0: counted and reported with their effect on who is reviewed, a warning only"
+ ],
+ "fixed_effects_note": "With three models the task-effects gap has a standard error near 4.6 points, so its sign on the holdout is not informative by itself. The difficulty explanation rests on the 12 development models.",
+ "already_seen": [
+  "averages over all 500 tasks for the 12 development models, including that failed tasks cost 1.2 to 2x solved ones",
+  "published success rates of the three holdout submissions",
+  "file names and sizes in the public listing of the holdout submissions",
+  "five development-half files of a sibling submission (20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high), read for file format and cost arithmetic only. Their logged cost left out visible output tokens on 120 of 142 calls; the holdout gpt-5.2 run may share this."
+ ],
+ "not_new": "The holdout is new tasks, not new model families. gpt-5.2-2025-12-11 is the same underlying model as development's gpt-5-2-high.",
+ "amendment_rule": "Any code change after the download needs its own commit and stated reason, and both results are reported.",
+ "timestamp_note": "Committed locally before the download. Not independently timestamped."
+}
