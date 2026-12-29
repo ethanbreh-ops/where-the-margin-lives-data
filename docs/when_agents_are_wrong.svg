@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Extra wrong answers picked per 100 checks, by ranking rule">
+<rect width="760" height="372" fill="#fcfcfb"/>
+<text x="20" y="30" fill="#0b0b0b" font-size="17" font-weight="600">Picking the costliest 20% surfaces more wrong answers. So do total tokens.</text>
+<text x="20" y="52" fill="#52514e" font-size="13" >Extra wrong answers picked per 100 checks, compared with picking at random. Average of three test runs.</text>
+<text x="20" y="70" fill="#52514e" font-size="13" >Dot = estimate (midpoint of best and worst case for one missing result), line = 90% interval.</text>
+<line x1="150.0" x2="150.0" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="150.0" y="334" fill="#52514e" font-size="12" text-anchor="middle">-5</text>
+<line x1="214.3" x2="214.3" y1="96" y2="316" stroke="#52514e" stroke-width="1"/>
+<text x="214.3" y="334" fill="#52514e" font-size="12" text-anchor="middle">0</text>
+<line x1="278.6" x2="278.6" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="278.6" y="334" fill="#52514e" font-size="12" text-anchor="middle">+5</text>
+<line x1="342.9" x2="342.9" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="342.9" y="334" fill="#52514e" font-size="12" text-anchor="middle">+10</text>
+<line x1="407.1" x2="407.1" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="407.1" y="334" fill="#52514e" font-size="12" text-anchor="middle">+15</text>
+<line x1="471.4" x2="471.4" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="471.4" y="334" fill="#52514e" font-size="12" text-anchor="middle">+20</text>
+<line x1="535.7" x2="535.7" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="535.7" y="334" fill="#52514e" font-size="12" text-anchor="middle">+25</text>
+<line x1="600.0" x2="600.0" y1="96" y2="316" stroke="#e1e0d9" stroke-width="1"/>
+<text x="600.0" y="334" fill="#52514e" font-size="12" text-anchor="middle">+30</text>
+<line x1="342.9" x2="342.9" y1="96" y2="316" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="342.9" y="354" fill="#0b0b0b" font-size="12" text-anchor="middle">minimum useful, set in advance</text>
+<text x="136" y="123" fill="#0b0b0b" font-size="14" text-anchor="end" font-weight="600">Run cost</text>
+<line x1="382.8" x2="560.1" y1="118" y2="118" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="468.8" cy="118" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="616" y="123" fill="#0b0b0b" font-size="14" font-weight="600">20 (13 to 27)</text>
+<text x="136" y="167" fill="#0b0b0b" font-size="14" text-anchor="end">Total tokens</text>
+<line x1="372.4" x2="550.5" y1="162" y2="162" stroke="#898781" stroke-width="2" stroke-linecap="round"/>
+<circle cx="468.5" cy="162" r="6" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<text x="616" y="167" fill="#0b0b0b" font-size="14" >20 (12 to 26)</text>
+<text x="136" y="211" fill="#0b0b0b" font-size="14" text-anchor="end">Number of calls</text>
+<line x1="346.5" x2="523.6" y1="206" y2="206" stroke="#898781" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.2" cy="206" r="6" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<text x="616" y="211" fill="#0b0b0b" font-size="14" >18 (10 to 24)</text>
+<text x="136" y="255" fill="#0b0b0b" font-size="14" text-anchor="end">Output tokens</text>
+<line x1="309.9" x2="487.4" y1="250" y2="250" stroke="#898781" stroke-width="2" stroke-linecap="round"/>
+<circle cx="397.9" cy="250" r="6" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<text x="616" y="255" fill="#0b0b0b" font-size="14" >14 (7 to 21)</text>
+<text x="136" y="299" fill="#0b0b0b" font-size="14" text-anchor="end">First-call input</text>
+<line x1="204.0" x2="443.8" y1="294" y2="294" stroke="#898781" stroke-width="2" stroke-linecap="round"/>
+<circle cx="328.0" cy="294" r="6" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<text x="616" y="299" fill="#0b0b0b" font-size="14" >9 (−1 to 18)</text>
+</svg>

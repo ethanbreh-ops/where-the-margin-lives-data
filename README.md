@@ -68,3 +68,17 @@ cost against the published cost, and flags upstream data problems in
 ```bash
 python snapshots/swebench/extract_trajectories.py --out data/swebench
 ```
+
+## Which finished answers to check
+
+[snapshots/review_rule/](snapshots/review_rule/) tests whether an agent's run cost tells
+you which finished answers a person should check. The rule and forecast were committed
+before the held-out runs were downloaded. See
+[docs/when_agents_are_wrong.md](docs/when_agents_are_wrong.md).
+
+```bash
+python snapshots/review_rule/review_rule.py dev   # rebuilds data/review_rule/development.json
+python snapshots/review_rule/chart.py             # rebuilds the chart
+```
+
+The scorer and downloader refuse to run a second time on the held-out runs.
