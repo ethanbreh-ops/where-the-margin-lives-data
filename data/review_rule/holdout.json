@@ -1,0 +1,379 @@
+{
+ "holdout_tasks_sha256": "0456bd5df803e0f06a3696c0f8e6a73223265b1fb02e6c8b4898cb03bf57346a",
+ "exit_counts": {
+  "Submitted": 743,
+  "LimitsExceeded": 7
+ },
+ "exit_counts_by_model": {
+  "20251201_mini-v1.17.1_glm-4.6": {
+   "Submitted": 249,
+   "LimitsExceeded": 1
+  },
+  "20251210_mini-v1.17.2_kimi-k2-thinking": {
+   "Submitted": 244,
+   "LimitsExceeded": 6
+  },
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": {
+   "Submitted": 250
+  }
+ },
+ "models": {
+  "20251201_mini-v1.17.1_glm-4.6": {
+   "N": 249,
+   "k": 49,
+   "F": 111,
+   "missing_verdicts": 1,
+   "C": {
+    "cost": 36,
+    "calls": 31,
+    "output": 31,
+    "total": 34,
+    "first_input": 25
+   },
+   "lift": {
+    "cost": [
+     28.891074502089996,
+     30.530284402917797
+    ],
+    "calls": [
+     18.686992869436935,
+     20.326202770264736
+    ],
+    "output": [
+     18.686992869436935,
+     20.326202770264736
+    ],
+    "total": [
+     24.80944184902877,
+     26.448651749856566
+    ],
+    "first_input": [
+     6.44209491025326,
+     8.081304811081061
+    ]
+   },
+   "reviewed_sha256": "c19aa425a2da86652bd83b57da28438cf5887412a7e229adbb80acbc9722c456"
+  },
+  "20251210_mini-v1.17.2_kimi-k2-thinking": {
+   "N": 244,
+   "k": 48,
+   "F": 82,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 25,
+    "calls": 25,
+    "output": 21,
+    "total": 25,
+    "first_input": 20
+   },
+   "lift": {
+    "cost": 18.476775956284158,
+    "calls": 18.476775956284158,
+    "output": 10.143442622950822,
+    "total": 18.476775956284158,
+    "first_input": 8.06010928961749
+   },
+   "reviewed_sha256": "7c3580179a7f580f71bfdf492ac331c898d8fd1b3c96e23e2d513ba3e2de1506"
+  },
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": {
+   "N": 250,
+   "k": 50,
+   "F": 82,
+   "missing_verdicts": 0,
+   "C": {
+    "cost": 22,
+    "calls": 24,
+    "output": 23,
+    "total": 24,
+    "first_input": 22
+   },
+   "lift": {
+    "cost": 11.2,
+    "calls": 15.199999999999998,
+    "output": 13.200000000000001,
+    "total": 15.199999999999998,
+    "first_input": 11.2
+   },
+   "reviewed_sha256": "7d998309d60fa709f7df3c1dbc52a523aeb9473494288e8a26eca54fedbe01cc"
+  }
+ },
+ "pooled": {
+  "cost": [
+   19.52261681945805,
+   20.069020119733985
+  ],
+  "calls": [
+   17.454589608573695,
+   18.00099290884963
+  ],
+  "output": [
+   14.010145164129254,
+   14.556548464405187
+  ],
+  "total": [
+   19.49540593510431,
+   20.04180923538024
+  ],
+  "first_input": [
+   8.567401399956916,
+   9.11380470023285
+  ]
+ },
+ "pooled_ci": {
+  "cost": [
+   13.106064472956009,
+   26.89490367300548
+  ],
+  "calls": [
+   10.281732981267487,
+   24.054260868956636
+  ],
+  "output": [
+   7.437278978199174,
+   21.24493110476403
+  ],
+  "total": [
+   12.29702081979,
+   26.15330201434156
+  ],
+  "first_input": [
+   -0.8032949308755741,
+   17.84844212357403
+  ]
+ },
+ "diff": {
+  "calls": [
+   2.068027210884354,
+   2.068027210884354
+  ],
+  "output": [
+   5.512471655328798,
+   5.512471655328798
+  ],
+  "total": [
+   0.027210884353741527,
+   0.027210884353741527
+  ],
+  "first_input": [
+   10.955215419501135,
+   10.955215419501135
+  ]
+ },
+ "diff_ci": {
+  "calls": [
+   -2.0,
+   7.469982993197278
+  ],
+  "output": [
+   0.722222222222222,
+   10.34637188208616
+  ],
+  "total": [
+   -2.6802721088435373,
+   4.068027210884353
+  ],
+  "first_input": [
+   1.3996598639455795,
+   21.759499083321263
+  ]
+ },
+ "missing_verdict_cases": {
+  "worst": [
+   13.106064472956009,
+   26.252182977345942
+  ],
+  "best": [
+   13.621936620590413,
+   26.89490367300548
+  ]
+ },
+ "verdict": "useful",
+ "infeasible_rankings": [],
+ "bands": {
+  "hard": {
+   "runs": 192,
+   "reviewed": 38,
+   "reviewed_wrong": 35,
+   "expected_wrong": 33.65727769498261,
+   "lift": 3.5334797500457613
+  },
+  "middle": {
+   "runs": 128,
+   "reviewed": 24,
+   "reviewed_wrong": 8,
+   "expected_wrong": 9.568106312292358,
+   "lift": -6.533776301218157
+  },
+  "easy": {
+   "runs": 422,
+   "reviewed": 84,
+   "reviewed_wrong": 11,
+   "expected_wrong": 10.761702127659575,
+   "lift": 0.2836879432624107
+  }
+ },
+ "fixed_effects": {
+  "model_effects": {
+   "gap": 25.058043647836197,
+   "se": 4.922481457152999
+  },
+  "model_and_task_effects": {
+   "gap": -0.6394947168536148,
+   "se": 5.016608570605066
+  }
+ },
+ "midrun": {
+  "10": {
+   "pooled": 12.827225130890053,
+   "eligible": 191,
+   "models": {
+    "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": 12.827225130890053
+   },
+   "active_runs_without_spend": {
+    "20251201_mini-v1.17.1_glm-4.6": 236,
+    "20251210_mini-v1.17.2_kimi-k2-thinking": 249
+   }
+  },
+  "20": {
+   "pooled": -4.234972677595628,
+   "eligible": 61,
+   "models": {
+    "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": -4.234972677595628
+   },
+   "active_runs_without_spend": {
+    "20251201_mini-v1.17.1_glm-4.6": 218,
+    "20251210_mini-v1.17.2_kimi-k2-thinking": 219
+   }
+  }
+ },
+ "break_even": {
+  "k": 147,
+  "C_cost_rule": 83,
+  "C_random_expected": 54.37452103495951,
+  "W_over_R": {
+   "s=1.0": {
+    "cost_rule": 1.7710843373493976,
+    "random": 2.7034720895378177
+   },
+   "s=0.5": {
+    "cost_rule": 3.5421686746987953,
+    "random": 5.406944179075635
+   },
+   "s=0.25": {
+    "cost_rule": 7.0843373493975905,
+    "random": 10.81388835815127
+   }
+  }
+ },
+ "replicates": 10000,
+ "seed": 20261228,
+ "strongest_baseline": "output",
+ "cost_beats_strongest_baseline": true,
+ "prediction_check": {
+  "20251201_mini-v1.17.1_glm-4.6": {
+   "predicted": 15.7,
+   "observed": [
+    28.891074502089996,
+    30.530284402917797
+   ],
+   "tolerance": 12.0,
+   "within_tolerance": false,
+   "positive": true
+  },
+  "20251210_mini-v1.17.2_kimi-k2-thinking": {
+   "predicted": 15.7,
+   "observed": 18.476775956284158,
+   "tolerance": 12.0,
+   "within_tolerance": true,
+   "positive": true
+  },
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": {
+   "predicted": 15.7,
+   "observed": 11.2,
+   "tolerance": 12.0,
+   "within_tolerance": true,
+   "positive": true
+  },
+  "pooled": {
+   "predicted": 15.7,
+   "observed": [
+    19.52261681945805,
+    20.069020119733985
+   ],
+   "tolerance": 7.0,
+   "within_tolerance": true,
+   "positive": true
+  }
+ },
+ "repriced_sensitivity": {
+  "pooled": [
+   17.481800492927437,
+   18.02820379320337
+  ],
+  "ci": [
+   12.095338580170301,
+   26.1293532646605
+  ],
+  "would_be_verdict": "useful",
+  "diff": {
+   "calls": [
+    0.027210884353741527,
+    0.027210884353741527
+   ],
+   "output": [
+    3.4716553287981853,
+    3.4716553287981853
+   ],
+   "total": [
+    -2.0136054421768708,
+    -2.0136054421768708
+   ],
+   "first_input": [
+    8.914399092970521,
+    8.914399092970521
+   ]
+  },
+  "diff_ci": {
+   "calls": [
+    -2.693877551020408,
+    6.109410430839002
+   ],
+   "output": [
+    0.02777777777777768,
+    9.581632653061225
+   ],
+   "total": [
+    -2.693877551020408,
+    2.06859410430839
+   ],
+   "first_input": [
+    0.6802721088435374,
+    20.6091752303758
+   ]
+  },
+  "models": {
+   "20251201_mini-v1.17.1_glm-4.6": [
+    22.768625522498155,
+    24.407835423325956
+   ],
+   "20251210_mini-v1.17.2_kimi-k2-thinking": 18.476775956284158,
+   "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": 11.2
+  }
+ },
+ "zero_priced_calls": {
+  "20251201_mini-v1.17.1_glm-4.6": {
+   "runs": 0,
+   "reviewed_changed": 0
+  },
+  "20251210_mini-v1.17.2_kimi-k2-thinking": {
+   "runs": 0,
+   "reviewed_changed": 0
+  },
+  "20251211_mini-v1.17.2_gpt-5.2-2025-12-11": {
+   "runs": 0,
+   "reviewed_changed": 0
+  }
+ },
+ "holdout_runs_sha256": "78b6900d565b7c8f56205aa5087525ff738eb3d48d5ad5afe0f87178a321e62e",
+ "scored_at_commit": "6e260f0ef476cddeb27d44c5064545c69d88a64f"
+}
