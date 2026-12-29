@@ -58,7 +58,7 @@ These are facts about this dataset, not conclusions yet.
 
 1. **Agentic coding is input-bound.** There are 48–119 input tokens per output token, and 68–97% of input is served from cache, except gpt-5-mini at 46%. Agent cost is therefore driven mainly by **cache-read price and prefill**, not output price.
    - This affects the bottom-up chain directly. The workload mix we cost on GPUs should be prefill- and cache-heavy, so the 8k/1k single-turn benchmark is closer than 1k/1k. InferenceX's agentic-trace runs are closer still.
-2. **At similar success rates, $/success spans about 14×.** Compare MiniMax 2.5 ($0.097, 75.8%) with Claude 4.6 Opus ($0.730, 75.6%), on the same scaffold and tasks. Most of the gap is price per token, not tokens used: MiniMax uses 2.8× *more* tokens per success.
+2. **At similar success rates, $/success differs by about 7.5×** (about 14× between the two extremes at 70%+ success, MiniMax 2.5 and Gemini 3 Pro). Compare MiniMax 2.5 ($0.097, 75.8%) with Claude 4.6 Opus ($0.730, 75.6%), on the same scaffold and tasks. Most of the gap is price per token, not tokens used: MiniMax uses 2.8× *more* tokens per success.
 3. **One generation pair goes against prediction 3.** Claude 4.5 Opus (high) → 4.6 Opus: tokens per success fell from 874k to 596k (0.68×) and $/success from $0.98 to $0.73. That's one pair, the reasoning settings differ, and the benchmark is contaminated. Prediction 3 concerns *future* releases, so this doesn't settle it, but it's a warning that "consumption inflation" may not hold for the newest generation.
    - **Pre-registration note:** we've now looked at this data. Prediction 3's threshold must be justified independently of it, and the report must say we saw it first.
 
